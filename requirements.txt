@@ -1,0 +1,6 @@
+langchain>=1.7,<2
+langchain-google-genai>=4.5.4,<5
+pymupdf
+streamlit
+python-dotenv>=1.2
+pydantic>=2
