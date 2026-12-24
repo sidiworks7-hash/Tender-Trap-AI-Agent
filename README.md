@@ -1,7 +1,7 @@
 Tender Trap – AI Government Tender Investigator
 
 An AI-powered tender analysis and eligibility assessment system designed to help businesses understand government tender requirements and evaluate their eligibility before applying.
-
+  
 About the Project
 
 Government tenders often contain lengthy documents with complex eligibility conditions, financial requirements, experience criteria, deadlines, and documentation requirements.
